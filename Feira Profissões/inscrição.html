@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscrição - Feira de Profissões 2025</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      background: #f4faff;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(90deg, #008cff, #00c9a7);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+      border-radius: 0 0 15px 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+
+    main {
+      max-width: 800px;
+      background: white;
+      margin: 2rem auto;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    }
+
+    p.intro {
+      text-align: center;
+      font-size: 1.1rem;
+      margin-bottom: 1rem;
+    }
+
+    a {
+      color: #008cff;
+      text-decoration: none;
+      font-weight: 600;
+      margin: 0 5px;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+
+    fieldset {
+      border: 2px solid #008cff;
+      border-radius: 12px;
+      margin-bottom: 1.5rem;
+      padding: 1.5rem;
+      background: #fafdff;
+    }
+
+    legend {
+      font-weight: 600;
+      font-size: 1.2rem;
+      color: #006bb3;
+    }
+
+    label {
+      display: block;
+      margin-top: 0.8rem;
+      font-weight: 500;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 0.6rem;
+      margin-top: 0.3rem;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 1rem;
+      transition: 0.3s ease;
+    }
+
+    input:focus, textarea:focus, select:focus {
+      outline: none;
+      border-color: #00c9a7;
+      box-shadow: 0 0 8px rgba(0, 201, 167, 0.3);
+    }
+
+    .form-actions {
+      text-align: center;
+      margin-top: 1.5rem;
+    }
+
+    button {
+      padding: 0.7rem 1.5rem;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    button[type="submit"] {
+      background: #00c9a7;
+      color: white;
+    }
+
+    button[type="submit"]:hover {
+      background: #00b395;
+      transform: scale(1.05);
+    }
+
+    button[type="reset"] {
+      background: #e2e8f0;
+      margin-left: 0.5rem;
+    }
+
+    button[type="reset"]:hover {
+      background: #cbd5e1;
+      transform: scale(1.05);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1.5rem;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    th {
+      background: #004d80;
+      color: white;
+      text-align: left;
+      padding: 0.8rem;
+    }
+
+    td {
+      padding: 0.8rem;
+      border-top: 1px solid #e2e8f0;
+    }
+
+    tr:nth-child(even) {
+      background: #f0f9ff;
+    }
+
+    /* Container para os radios e checkboxes ficarem lado a lado */
+.option-group {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.8rem;
+}
+
+.option-group label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+    /* Estilos para o rodapé */
+    footer {
+      background: #004d80;
+      color: white;
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      padding: 2rem 1rem;
+      margin-top: 2rem;
+    }
+    footer div {
+      margin: 0.5rem 1rem;
+      max-width: 250px;
+    }
+    footer h4 {
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+    }
+    footer a {
+      color: #aee8ff;
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+    footer .social i {
+      font-size: 1.3rem;
+      margin: 0 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🎓 Inscrição para Feira de Profissões 2025</h1>
+  </header>
+
+  <main>
+    <p class="intro">🚀 Está pronto para descobrir o seu futuro? Preencha o formulário abaixo e garanta sua vaga para as <strong>palestras e workshops</strong> da Feira de Profissões 2025. Vai ser incrível! </p>
+
+    <p style="text-align:center;">
+      <a href="#dados">Ir para Dados Pessoais</a> | 
+      <a href="#mensagem"> Mensagem</a> | 
+      <a href="#tabela">Ver Palestras</a>
+    </p>
+
+    <form method="post" action="#">
+      <fieldset id="dados">
+        <legend>Dados Pessoais</legend>
+        <label for="nome"><i class="fa-solid fa-user"></i> Nome completo:</label>
+        <input type="text" id="nome" name="nome" placeholder="Ex: Ana Beatriz da Silva" required minlength="5" maxlength="80">
+
+        <label for="email"><i class="fa-solid fa-envelope"></i> E-mail:</label>
+        <input type="email" id="email" name="email" placeholder="xxxxx@email.com" required>
+
+        <label for="telefone"><i class="fa-solid fa-phone"></i> Telefone:</label>
+        <input type="text" id="telefone" name="telefone" placeholder="(11) 91234-5678" pattern="^\(\d{2}\)\d{5}-\d{4}$" title="Formato esperado: (XX)XXXXX-XXXX">
+
+        <label for="cpf"><i class="fa-solid fa-id-card"></i> CPF:</label>
+        <input type="text" id="cpf" name="cpf" placeholder="000.000.000-00" pattern="^\d{3}\.\d{3}\.\d{3}-\d{2}$" title="Digite no formato 000.000.000-00">
+
+        <label for="cep"><i class="fa-solid fa-map-marker-alt"></i> CEP:</label>
+        <input type="text" id="cep" name="cep" placeholder="12345-678" pattern="^\d{5}-\d{3}$" title="Digite no formato 00000-000">
+      </fieldset>
+
+      <fieldset>
+        <legend>Preferências</legend>
+        
+        <label for="area"><i class="fa-solid fa-graduation-cap"></i> Área de Interesse:</label>
+        <select id="area" name="area" required>
+          <option value="">Selecione...</option>
+          <option value="tecnologia">Tecnologia</option>
+          <option value="saude">Saúde</option>
+          <option value="humanas">Humanas</option>
+        </select>
+      
+        <p><strong>Turno Preferido:</strong></p>
+        <div class="option-group">
+          <label><input type="radio" name="turno" value="manha" required> Manhã</label>
+          <label><input type="radio" name="turno" value="tarde"> Tarde</label>
+          <label><input type="radio" name="turno" value="noite"> Noite</label>
+        </div>
+      
+        <p><strong>Interesses:</strong></p>
+        <div class="option-group">
+          <label><input type="checkbox" name="interesses" value="palestras"> Palestras</label>
+          <label><input type="checkbox" name="interesses" value="workshops"> Workshops</label>
+          <label><input type="checkbox" name="interesses" value="mentoria"> Mentoria</label>
+        </div>
+      
+        <label for="arquivo"><i class="fa-solid fa-file-pdf"></i> Envie suas perguntas (PDF):</label>
+        <input type="file" id="arquivo" name="arquivo" accept=".pdf">
+      </fieldset>
+      
+      <fieldset id="mensagem">
+        <legend>Mensagem</legend>
+        <label for="msg"><i class="fa-solid fa-comment-dots"></i> Mensagem:</label>
+        <textarea id="msg" name="mensagem" rows="4" placeholder="Escreva sua dúvida ou comentário aqui 👇" required minlength="10"></textarea>
+      </fieldset>
+
+      <div class="form-actions">
+        <button type="submit"><i class="fa-solid fa-paper-plane"></i> Enviar Inscrição</button>
+        <button type="reset"><i class="fa-solid fa-eraser"></i> Limpar</button>
+      </div>
+    </form>
+
+    <h2 id="tabela"> Profissões e Palestras disponíveis</h2>
+    <table>
+      <tr>
+        <th>Profissão</th>
+        <th>Palestra</th>
+        <th>Horário</th>
+      </tr>
+      <tr>
+        <td>Engenheiro</td>
+        <td>Inovação e Sustentabilidade</td>
+        <td>09:00</td>
+      </tr>
+      <tr>
+        <td>Médico</td>
+        <td>Avanços na Medicina</td>
+        <td>11:00</td>
+      </tr>
+      <tr>
+        <td>Advogado</td>
+        <td>Direito e Novas Tecnologias</td>
+        <td>14:00</td>
+      </tr>
+    </table>
+  </main>
+
+  <footer>
+    <div>
+      <h4>Feira de Profissões 2025</h4>
+      <p>Um evento para ajudar estudantes a explorarem suas vocações, conhecerem diferentes áreas de atuação e se prepararem para o futuro profissional.</p>
+    </div>
+    <div>
+      <h4>Links Rápidos</h4>
+      <p><a href="#">Inscrição</a></p>
+      <p><a href="#">Palestras</a></p>
+      <p><a href="http://127.0.0.1:5500/index.html">Página Principal</a></p>
+    </div>
+    <div>
+      <h4>Contato</h4>
+      <p>Email: UNISESP@gmail.com</p>
+      <p>Telefone: (11) 3333-4444</p>
+      <p>Endereço: Rua das Oportunidades, 463 - São Paulo/SP</p>
+    </div>
+    <div class="social">
+      <h4>Siga-nos</h4>
+      <i class="fa-brands fa-instagram"></i>
+      <i class="fa-brands fa-facebook"></i>
+      <i class="fa-brands fa-x-twitter"></i>
+    </div>
+  </footer>
+
+  <div style="background:#00385f;color:white;text-align:center;padding:0.5rem;">
+    © 2025 Faculdade UNISESP. Todos os direitos reservados.
+  </div>
+
+  <script>
+    // Seleciona o formulário
+    const form = document.querySelector("form");
+  
+    form.addEventListener("submit", function(event) {
+      event.preventDefault(); // impede o envio real para servidor
+  
+      // Cria a mensagem de agradecimento
+      const agradecimento = document.createElement("div");
+      agradecimento.style.textAlign = "center";
+      agradecimento.style.marginTop = "2rem";
+      agradecimento.innerHTML = `
+        <h2>🎉 Obrigada por entrar em contato!</h2>
+        <p>Em breve sua inscrição será confirmada.</p>
+        <button id="voltarBtn" style="
+          padding: 0.7rem 1.5rem;
+          border: none;
+          border-radius: 8px;
+          font-size: 1rem;
+          font-weight: 600;
+          cursor: pointer;
+          background: #008cff;
+          color: white;
+          margin-top: 1rem;
+        ">Voltar à Página Inicial</button>
+      `;
+  
+      // Substitui o formulário pela mensagem
+      form.replaceWith(agradecimento);
+  
+      // Adiciona evento ao botão de voltar
+      document.getElementById("voltarBtn").addEventListener("click", function() {
+        window.location.href = "/"; // volta para a página inicial
+      });
+    });
+  </script>
+  
+</body>
+</html>

@@ -135,33 +135,37 @@
       background-color: #ffffff;
     }
 
-    /* RODAPÉ */
-    footer {
-      background: #003366;
+  /* Estilos para o rodapé */
+  footer {
+      background: #004d80;
       color: white;
-      text-align: center;
-      padding: 20px 10px;
-      margin-top: 40px;
-      border-top-left-radius: 20px;
-      border-top-right-radius: 20px;
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      padding: 2rem 1rem;
+      margin-top: 2rem;
     }
-
+    footer div {
+      margin: 0.5rem 1rem;
+      max-width: 250px;
+    }
+    footer h4 {
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+    }
     footer a {
-      color: #ffcc00;
-      margin: 0 10px;
-      font-size: 1.2em;
-      transition: color 0.3s;
+      color: #aee8ff;
+      text-decoration: none;
     }
-
     footer a:hover {
-      color: #ffffff;
+      text-decoration: underline;
     }
-
-    footer img {
-      width: 25px;
-      vertical-align: middle;
+    footer .social i {
+      font-size: 1.3rem;
       margin: 0 5px;
+      cursor: pointer;
     }
+  
 
     /* RESPONSIVO */
     @media(max-width:768px){
@@ -198,6 +202,7 @@
       <li><a href="#programacao">Programação</a></li>
       <li><a href="https://guiadoestudante.abril.com.br/" target="_blank">Visite o Guia do Estudante</a></li>
       <li><a href="programa-oficial.pdf" download>Baixar Programa Oficial (PDF)</a></li>
+      <li><a href="http://127.0.0.1:5500/inscri%C3%A7%C3%A3o.html"> Faça sua Inscrição</a></li>
     </ul>
   </section>
 
@@ -214,33 +219,121 @@
 
   <section>
     <h2>Profissões por Área</h2>
-    <ul>
-      <li class="area">
-        <img class="icone" src="https://cdn-icons-png.flaticon.com/512/907/907122.png" alt="Tecnologia"> Tecnológica
+    <div class="grid-areas">
+      <!-- Área Tecnológica -->
+      <div class="card-area tecnologia">
+        <div class="card-header">
+          <img class="icone-area" src="https://cdn-icons-png.flaticon.com/512/907/907122.png" alt="Tecnologia">
+          <h3>Tecnológica</h3>
+        </div>
         <ul>
-          <li><img class="icone" src="https://cdn-icons-png.flaticon.com/512/1055/1055646.png" alt="Programador"> <a href="Programador.html">Programador</a></li>
-          <li><img class="icone" src="https://cdn-icons-png.flaticon.com/512/4299/4299956.png" alt="Designer"> <a href="Designer.html">Designer de Software</a></li>
-          <li><img class="icone" src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Analista"> <a href="Analista.html">Analista de Sistemas</a></li>
+          <li><img class="icone" src="https://cdn-icons-png.flaticon.com/512/1055/1055646.png" alt="Programador"><a href="Programador.html">Programador</a></li>
+          <li><img class="icone" src="https://cdn-icons-png.flaticon.com/512/4299/4299956.png" alt="Designer"><a href="Designer.html">Designer de Software</a></li>
+          <li><img class="icone" src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Analista"><a href="Analista.html">Analista de Sistemas</a></li>
         </ul>
-      </li>
-      <li class="area">
-        <img class="icone" src="MED.png" alt="Saúde"> Saúde
+      </div>
+  
+      <!-- Área Saúde -->
+      <div class="card-area saude">
+        <div class="card-header">
+          <img class="icone-area" src="MED.png" alt="Saúde">
+          <h3>Saúde</h3>
+        </div>
         <ul>
-          <li><img class="icone" src="https://cdn-icons-png.flaticon.com/512/3774/3774299.png" alt="Médico"> <a href="Medico.html">Médico</a></li>
-          <li><img class="icone" src="https://cdn-icons-png.flaticon.com/512/3209/3209074.png" alt="Enfermeiro"> <a href="Enfermeiro.html">Enfermeiro</a></li>
-          <li><img class="icone" src="https://cdn-icons-png.flaticon.com/512/4320/4320354.png" alt="Fisioterapeuta"> <a href="Fisioterapeuta.html">Fisioterapeuta</a></li>
+          <li><img class="icone" src="https://cdn-icons-png.flaticon.com/512/3774/3774299.png" alt="Médico"><a href="Medico.html">Médico</a></li>
+          <li><img class="icone" src="https://cdn-icons-png.flaticon.com/512/3209/3209074.png" alt="Enfermeiro"><a href="Enfermeiro.html">Enfermeiro</a></li>
+          <li><img class="icone" src="https://cdn-icons-png.flaticon.com/512/4320/4320354.png" alt="Fisioterapeuta"><a href="Fisioterapeuta.html">Fisioterapeuta</a></li>
         </ul>
-      </li>
-      <li class="area">
-        <img class="icone" src="https://cdn-icons-png.flaticon.com/512/921/921347.png" alt="Humanas"> Humanas
+      </div>
+  
+      <!-- Área Humanas -->
+      <div class="card-area humanas">
+        <div class="card-header">
+          <img class="icone-area" src="https://cdn-icons-png.flaticon.com/512/921/921347.png" alt="Humanas">
+          <h3>Humanas</h3>
+        </div>
         <ul>
-          <li><img class="icone" src="ADV.png" alt="Advogado"> <a href="Advogado.html">Advogado</a></li>
-          <li><img class="icone" src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png" alt="Professor"> <a href="Professor.html">Professor</a></li>
-          <li><img class="icone" src="https://cdn-icons-png.flaticon.com/512/201/201818.png" alt="Psicólogo"> <a href="Psicologo.html">Psicólogo</a></li>
+          <li><img class="icone" src="ADV.png" alt="Advogado"><a href="Advogado.html">Advogado</a></li>
+          <li><img class="icone" src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png" alt="Professor"><a href="Professor.html">Professor</a></li>
+          <li><img class="icone" src="https://cdn-icons-png.flaticon.com/512/201/201818.png" alt="Psicólogo"><a href="Psicologo.html">Psicólogo</a></li>
         </ul>
-      </li>
-    </ul>
+      </div>
+    </div>
   </section>
+  
+  <style>
+  /* GRID DE ÁREAS */
+  .grid-areas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+  }
+  
+  /* CARD DAS ÁREAS */
+  .card-area {
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .card-area:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+  }
+  
+  /* CABEÇALHO DOS CARDS */
+  .card-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+  }
+  .card-header h3 {
+    margin: 0;
+    margin-left: 10px;
+    font-size: 1.4em;
+    font-weight: 600;
+  }
+  
+  /* ÍCONES */
+  .icone-area {
+    width: 40px;
+    height: 40px;
+  }
+  .icone {
+    width: 22px;
+    vertical-align: middle;
+    margin-right: 8px;
+  }
+  .card-area ul {
+    list-style: none;
+    padding: 0;
+  }
+  .card-area li {
+    margin-bottom: 10px;
+  }
+  .card-area a {
+    text-decoration: none;
+    color: #006699;
+    font-weight: 500;
+    transition: color 0.2s;
+  }
+  .card-area a:hover {
+    color: #003366;
+  }
+  
+  /* CORES DIFERENTES POR ÁREA */
+  .card-area.tecnologia { border-left: 5px solid #007BFF; }
+  .card-area.saude { border-left: 5px solid #28a745; }
+  .card-area.humanas { border-left: 5px solid #ff9800; }
+  
+  /* RESPONSIVO */
+  @media(max-width:768px){
+    .card-header h3 { font-size: 1.2em; }
+  }
+  </style>
+  
 
   <section id="programacao">
     <h2>Programação</h2>
@@ -375,14 +468,35 @@
       </style>
       
 
-  <footer>
-    <p>&copy; 2025 - Feira de Profissões | Desenvolvido pela Universidade UNISESP</p>
-    <p>
-      <a href="https://facebook.com" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook"></a> 
-      <a href="https://instagram.com" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram"></a>
-      <a href="https://linkedin.com" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/3536/3536505.png" alt="LinkedIn"></a>
-    </p>
-  </footer>
+      <footer>
+        <div>
+          <h4>Feira de Profissões 2025</h4>
+          <p>Um evento para ajudar estudantes a explorarem suas vocações, conhecerem diferentes áreas de atuação e se prepararem para o futuro profissional.</p>
+        </div>
+        <div>
+          <h4>Links Rápidos</h4>
+          <p><a href="http://127.0.0.1:5500/inscri%C3%A7%C3%A3o.html">Inscrição</a></p>
+          <p><a href="#">Palestras</a></p>
+          <p><a href="http://127.0.0.1:5500/index.html">Página Principal</a></p>
+        </div>
+        <div>
+          <h4>Contato</h4>
+          <p>Email: UNISESP@gmail.com</p>
+          <p>Telefone: (11) 3333-4444</p>
+          <p>Endereço: Rua das Oportunidades, 463 - São Paulo/SP</p>
+        </div>
+        <div class="social">
+          <h4>Siga-nos</h4>
+          <i class="fa-brands fa-instagram"></i>
+          <i class="fa-brands fa-facebook"></i>
+          <i class="fa-brands fa-x-twitter"></i>
+        </div>
+      </footer>
+    
+      <div style="background:#00385f;color:white;text-align:center;padding:0.5rem;">
+        © 2025 Faculdade UNISESP. Todos os direitos reservados.
+      </div>
+    
 
 </body>
 </html>
